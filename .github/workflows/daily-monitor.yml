@@ -1,9 +1,6 @@
 name: TabiTabi daily monitoring
 
 on:
-  schedule:
-    # 09:00 JST = 00:00 UTC. GitHub may delay scheduled jobs during load.
-    - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:
